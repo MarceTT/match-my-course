@@ -3,28 +3,26 @@ import Link from "next/link";
 
 import CurrencySelector from "../components/CurrencySelector";
 import MicrositeDialogs from "../components/MicrositeDialogs";
-import SchoolMediaGallery from "../components/SchoolMediaGallery";
 import ProgrammeSectionLayout from "../components/ProgrammeSectionLayout";
-
-import { IrlandaSchoolMedia } from "../data/schoolMedia";
 
 import "../styles/paises/irlanda-principal-b.css";
 import "../styles/paises/irlanda-irlanda-ofertas-originales.css";
 import "../styles/paises/irlanda-experiencias.css";
 import "../styles/paises/currency-selector.css";
 import "../styles/paises/irlanda-inline.css";
+import "../styles/page-stability.css";
+import "../styles/header-fixed-countries.css";
 
 /**
  * /beneficios-empresa/irlanda — ported from the published source, class for
- * class, against its own stylesheets. Re-port with
- * `scripts/microsite/portMicrosite.py`; the source changes often.
+ * class. Re-port with `scripts/microsite/portMicrosite.py`.
  *
- * The source page's body classes move onto the wrapper below, since the
- * microsite cannot style the shared <body>.
+ * The school photo/video galleries were removed upstream and are gone here too:
+ * the source no longer ships `data-modal` triggers, the media dialog, or the
+ * script that drove them.
  *
- * Behaviour the source loads as external scripts is supplied by components:
- * the currency converter, the offerings reflow, and the contact dialog, which
- * replaces the Netlify form and posts to our own backend.
+ * `page-stability.css` and `header-fixed-countries.css` are adapted rather than
+ * copied — see their headers.
  */
 
 export const metadata: Metadata = {
@@ -40,7 +38,7 @@ export const viewport: Viewport = {
 export default function IrlandaPage() {
   return (
     <div className="principal-b-page">
-      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
+      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img loading="eager" alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
 <section className="hero"><div aria-hidden="true" className="blob one"></div><div aria-hidden="true" className="blob two"></div><div aria-hidden="true" className="blob three"></div><div aria-hidden="true" className="blob yellow"></div><div className="container hero-inner"><span className="eyebrow">IRLANDA · PROGRAMAS INTERNACIONALES</span>
 <h1><span className="hero-title-line">Cursos de inglés en Irlanda</span><span className="hero-title-line hero-title-line-two accent">para adultos y jóvenes</span></h1>
 <p><strong>Vive una experiencia única. </strong>Descubre diferentes formas de estudiar en Irlanda, desde cursos de inglés de corta duración y programas de estudio y trabajo hasta campamentos educativos para jóvenes y experiencias que combinan el aprendizaje del idioma con actividades deportivas. Encuentra el programa que mejor se adapte a tus intereses y objetivos.</p></div></section>
@@ -48,7 +46,7 @@ export default function IrlandaPage() {
 <section className="section destinations principal-b-auto-section" id="adultos"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">VIVE LA EXPERIENCIA IRLANDESA</span><h2 id="ingles-corta-duracion">Cursos de inglés en Irlanda <span className="accent">de 2 a 4 semanas con alojamiento</span></h2><p>Compara cursos de inglés en Irlanda de 2, 3 y 4 semanas, con alternativas de alojamiento en familia anfitriona o residencia. Revisa los packs de curso y alojamiento disponibles en diferentes escuelas y ciudades para encontrar una opción adaptada a tu estancia.</p></div><div className="principal-b-irish-offers"><div className="compact-grid principal-b-auto-cards" id="principalBIrishPackGrid">
 <article className="compact-card" data-city="Cork" data-course="Inglés General 20 horas" data-school="ucc">
 <div className="compact-photo">
-<img alt="University College Cork" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ucc-cover-vivid.webp" />
+<img decoding="async" alt="University College Cork" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ucc-cover-vivid.webp" />
 <span className="photo-school">University College Cork</span>
 </div>
 <div className="compact-content">
@@ -57,7 +55,7 @@ export default function IrlandaPage() {
 <p className="kicker">CORK · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Logo oficial University College Cork" className="compact-logo" src="/beneficios-empresa/irlanda/ucc-logo-oficial.png" />
+<img decoding="async" loading="lazy" alt="Logo oficial University College Cork" className="compact-logo" src="/beneficios-empresa/irlanda/ucc-logo-oficial.png" />
 </div>
 <p className="compact-hours">20 horas de inglés por semana</p>
 <div className="compact-prices"><div><strong>€1.365</strong><span>2 semanas</span></div><div><strong>€2.030</strong><span>3 semanas</span></div><div><strong>€2.615</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer, alojamiento en familia anfitriona y comidas incluidos. Seguro médico no incluido; materiales incluidos.</p>
@@ -72,10 +70,7 @@ export default function IrlandaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en euros (EUR). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions">
-<button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button>
-<button className="media-action" data-modal="video" type="button">Ver video de la escuela <span aria-hidden="true">▶</span></button>
-</div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20University%20College%20Cork%20que%20se%20cursa%20en%20Irlanda.">Consultar este programa →</a>
 </div>
 </details>
@@ -83,7 +78,7 @@ export default function IrlandaPage() {
 </article>
 <article className="compact-card" data-city="Cork" data-course="Inglés General 20 horas" data-school="cec">
 <div className="compact-photo">
-<img alt="Edificio de Cork English College en Cork" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/cec-cover.webp" />
+<img decoding="async" alt="Edificio de Cork English College en Cork" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/cec-cover.webp" />
 <span className="photo-school">Cork English College</span>
 </div>
 <div className="compact-content">
@@ -92,7 +87,7 @@ export default function IrlandaPage() {
 <p className="kicker">CORK · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Logo Cork English College" className="compact-logo cec-logo" src="/beneficios-empresa/irlanda/cec-logo.png" />
+<img decoding="async" loading="lazy" alt="Logo Cork English College" className="compact-logo cec-logo" src="/beneficios-empresa/irlanda/cec-logo.png" />
 </div>
 <p className="compact-hours">20 horas de inglés por semana</p>
 <div className="compact-prices"><div><strong>€1.670</strong><span>2 semanas</span></div><div><strong>€2.335</strong><span>3 semanas</span></div><div><strong>€3.000</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer, alojamiento en familia anfitriona y comidas incluidos. Materiales y seguro médico no incluidos.</p>
@@ -107,9 +102,7 @@ export default function IrlandaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos los materiales del curso y el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en euros (EUR). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions">
-<button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button>
-</div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20Cork%20English%20College%20que%20se%20cursa%20en%20Irlanda.">Consultar este programa →</a>
 </div>
 </details>
@@ -117,7 +110,7 @@ export default function IrlandaPage() {
 </article>
 <article className="compact-card" data-city="Dublín" data-course="Inglés General 18 horas" data-school="ces">
 <div className="compact-photo">
-<img alt="Vista urbana de Dublín en la zona de Centre of English Studies" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ces-dublin-vivid.webp" />
+<img decoding="async" alt="Vista urbana de Dublín en la zona de Centre of English Studies" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ces-dublin-vivid.webp" />
 <span className="photo-school">Centre of English Studies</span>
 </div>
 <div className="compact-content">
@@ -126,7 +119,7 @@ export default function IrlandaPage() {
 <p className="kicker">DUBLÍN · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/irlanda/ces-logo-badge.png" />
+<img decoding="async" loading="lazy" alt="Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/irlanda/ces-logo-badge.png" />
 </div>
 <p className="compact-hours">18 horas de inglés por semana</p>
 <div className="compact-prices"><div><strong>€1.773</strong><span>2 semanas</span></div><div><strong>€2.527</strong><span>3 semanas</span></div><div><strong>€3.281</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer, alojamiento en residencia de estudiantes y comidas incluidos. Materiales y seguro médico no incluidos.</p>
@@ -141,10 +134,7 @@ export default function IrlandaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos los materiales del curso y el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en euros (EUR). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions">
-<button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button>
-<button className="media-action" data-modal="video" type="button">Ver video de la escuela <span aria-hidden="true">▶</span></button>
-</div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20Centre%20of%20English%20Studies%20que%20se%20cursa%20en%20Irlanda.">Consultar este programa →</a>
 </div>
 </details>
@@ -152,13 +142,13 @@ export default function IrlandaPage() {
 </article>
 <article className="compact-card" data-city="Limerick" data-course="Inglés General 15 horas" data-school="ul">
 <div className="compact-photo">
-<img alt="Fachada de University of Limerick" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ul-fachada-actualizada.webp" />
+<img decoding="async" alt="Fachada de University of Limerick" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/ul-fachada-actualizada.webp" />
 <span className="photo-school">University of Limerick</span>
 </div>
 <div className="compact-content">
 <div className="compact-heading">
 <div><p className="kicker">LIMERICK · INGLÉS GENERAL</p><h3>Curso + Alojamiento</h3></div>
-<img alt="Logo University of Limerick" className="compact-logo ul-logo" src="/beneficios-empresa/irlanda/ul-logo.png" />
+<img decoding="async" loading="lazy" alt="Logo University of Limerick" className="compact-logo ul-logo" src="/beneficios-empresa/irlanda/ul-logo.png" />
 </div>
 <p className="compact-hours">15 horas de inglés por semana</p>
 <div className="compact-prices"><div><strong>€1.290</strong><span>2 semanas</span></div><div><strong>€1.860</strong><span>3 semanas</span></div><div><strong>€2.430</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer, alojamiento en residencia de estudiantes y comidas incluidos. Seguro médico no incluido; materiales incluidos.</p>
@@ -173,7 +163,7 @@ export default function IrlandaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en euros (EUR). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions"><button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button></div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20University%20of%20Limerick%20que%20se%20cursa%20en%20Irlanda.">Consultar este programa →</a>
 </div>
 </details>
@@ -181,7 +171,7 @@ export default function IrlandaPage() {
 </article>
 <article className="compact-card" data-city="Galway" data-course="Inglés General 20 horas" data-school="gci">
 <div className="compact-photo">
-<img alt="Fachada de Galway Cultural Institute" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/gci-fachada-actualizada.webp" />
+<img decoding="async" alt="Fachada de Galway Cultural Institute" className="compact-cover" loading="lazy" src="/beneficios-empresa/irlanda/gci-fachada-actualizada.webp" />
 <span className="photo-school">Galway Cultural Institute</span>
 </div>
 <div className="compact-content">
@@ -190,7 +180,7 @@ export default function IrlandaPage() {
 <p className="kicker">GALWAY · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Logo oficial Galway Cultural Institute" className="compact-logo gci-logo" src="/beneficios-empresa/irlanda/gci-logo-oficial.png" />
+<img decoding="async" loading="lazy" alt="Logo oficial Galway Cultural Institute" className="compact-logo gci-logo" src="/beneficios-empresa/irlanda/gci-logo-oficial.png" />
 </div>
 <p className="compact-hours">20 horas de inglés por semana</p>
 <div className="compact-prices"><div><strong>€1.555</strong><span>2 semanas</span></div><div><strong>€2.175</strong><span>3 semanas</span></div><div><strong>€2.795</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer, alojamiento en residencia de estudiantes y comidas incluidos. Materiales y seguro médico no incluidos.</p>
@@ -205,41 +195,13 @@ export default function IrlandaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos los materiales del curso y el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en euros (EUR). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions">
-<button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button>
-</div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20Galway%20Cultural%20Institute%20que%20se%20cursa%20en%20Irlanda.">Consultar este programa →</a>
 </div>
 </details>
 </div>
 </article>
-</div><dialog aria-labelledby="modalTitle" className="media-dialog" id="principalBIrishMediaDialog">
-<div className="modal-top">
-<div>
-<p className="modal-eyebrow" id="principalBIrishModalEyebrow">ESCUELA</p>
-<h2 id="principalBIrishModalTitle">Galería de la escuela</h2>
-</div>
-<button aria-label="Cerrar ventana" className="modal-close" id="principalBIrishCloseModal" type="button">×</button>
-</div>
-<div className="modal-photos" hidden={true} id="principalBIrishModalPhotos">
-<figure>
-<img alt="Fotografía de la escuela" id="principalBIrishGalleryImage" />
-<figcaption>
-<span id="principalBIrishGalleryCaption"></span>
-<span id="principalBIrishGalleryCount"></span>
-</figcaption>
-</figure>
-<div className="photo-navigation">
-<button id="principalBIrishPrevPhoto" type="button">← Anterior</button>
-<button id="principalBIrishNextPhoto" type="button">Siguiente →</button>
-</div>
-<div aria-label="Seleccionar fotografía" className="photo-thumbs" id="principalBIrishPhotoThumbs"></div>
-</div>
-<div hidden={true} id="principalBIrishModalVideo">
-<div className="video-holder" id="principalBIrishVideoHolder"></div>
-<p className="video-note" id="principalBIrishVideoNote">Video de la escuela.</p>
-</div>
-</dialog></div></div></div></section><section className="section long-term principal-b-auto-section principal-b-work-feature" id="larga-duracion">
+</div></div></div></div></section><section className="section long-term principal-b-auto-section principal-b-work-feature" id="larga-duracion">
 <div aria-hidden="true" className="principal-b-work-backdrop"></div>
 <svg aria-hidden="true" className="principal-b-work-clip-defs" focusable="false" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs><clipPath clipPathUnits="objectBoundingBox" id="principal-b-work-curve"><path d="M .67 0 C .41 .01 .30 .11 .26 .30 C .19 .53 .14 .79 0 1 L 1 1 L 1 0 Z" /></clipPath></defs></svg>
 <div className="container principal-b-work-container">
@@ -257,13 +219,13 @@ export default function IrlandaPage() {
 </div>
 </div>
 </section><section className="section principal-b-auto-section junior" id="jovenes"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">PROGRAMAS PARA JÓVENES</span><h2 id="campamentos-experiencias">Campamentos de inglés en Irlanda <span className="accent">para jóvenes</span></h2><p>Dale a tu hijo la oportunidad de vivir una experiencia educativa internacional. Programas que combinan aprendizaje, actividades culturales, excursiones y convivencia con jóvenes de distintas nacionalidades, en entornos supervisados que favorecen su independencia, confianza y desarrollo personal.</p></div><div className="programmes principal-b-auto-cards principal-b-junior-cards"><Link className="programme-card" href="/beneficios-empresa/irlanda/junior/emerald-cultural-institute/sandford-park-school"><div className="programme-photo"><img alt="Edificio de Sandford Park School en Dublín" decoding="async" loading="lazy" src="/beneficios-empresa/assets/sandford-card.webp" /><span aria-hidden="true" className="programme-go">↗</span></div><div className="programme-copy"><span className="programme-place">DUBLÍN · IRLANDA</span><h3>Sandford Park School</h3><p>Programa para jóvenes</p></div></Link><Link className="programme-card" href="/beneficios-empresa/irlanda/junior/emerald-cultural-institute/alexandra-college">
-<div className="programme-photo"><img alt="Estudiantes compartiendo en Alexandra College, Dublín" decoding="async" loading="lazy" src="/beneficios-empresa/irlanda/junior/emerald-cultural-institute/alexandra-college/media/hero.webp" /><span aria-hidden="true" className="programme-go">↗</span></div>
+<div className="programme-photo"><img fetchPriority="high" alt="Estudiantes compartiendo en Alexandra College, Dublín" decoding="async" loading="eager" src="/beneficios-empresa/irlanda/junior/emerald-cultural-institute/alexandra-college/media/hero.webp" /><span aria-hidden="true" className="programme-go">↗</span></div>
 <div className="programme-copy"><span className="programme-place">DUBLÍN · IRLANDA</span><h3>Alexandra College</h3><p>Programa para jóvenes</p></div>
 </Link></div></div></div></section><section className="section principal-b-auto-section experience"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">PROGRAMAS PARA JÓVENES Y ADULTOS</span><h2 id="ingles-deportes">Cursos de inglés con <span className="accent">golf, rugby y deportes en Irlanda</span></h2><p>Ofrece a tu hijo una experiencia internacional que combina aprendizaje, nuevas amistades y actividades culturales o deportivas. Nuestros programas incluyen campamentos educativos y cursos especializados en fútbol, rugby y golf, diseñados para desarrollar sus habilidades, confianza e independencia.</p><p>Además, algunos programas de inglés y golf están disponibles para adultos, permitiendo que padres e hijos disfruten juntos de esta experiencia en el extranjero.</p></div><div className="programmes principal-b-auto-cards"><Link className="programme-card" href="/beneficios-empresa/irlanda/avanti-language-institute/ingles-golf"><div className="programme-photo"><img alt="Campo de golf en Naas, Irlanda" decoding="async" loading="lazy" src="/beneficios-empresa/irlanda/avanti-language-institute/ingles-golf/media/golf-hero.webp" /><span aria-hidden="true" className="programme-go">↗</span></div><div className="programme-copy"><span className="programme-place">NAAS · IRLANDA</span><h3>English + Golf en Craddockstown Golf Club</h3><p>Programa para adultos y jóvenes</p></div></Link><Link className="programme-card" href="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-golf"><div className="programme-photo"><img alt="Campo de golf del programa en Cork" decoding="async" loading="lazy" src="/beneficios-empresa/assets/cec-golf-card-new.webp" /><span aria-hidden="true" className="programme-go">↗</span></div><div className="programme-copy"><span className="programme-place">CORK · IRLANDA</span><h3>English + Golf con Fota Island Golf Academy</h3><p>Programa para jóvenes</p></div></Link><Link className="programme-card" href="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-futbol"><div className="programme-photo"><img alt="Equipo juvenil de fútbol en la cancha" decoding="async" loading="lazy" src="/beneficios-empresa/assets/sports-football-team-portrait.webp" /><span aria-hidden="true" className="programme-go">↗</span></div><div className="programme-copy"><span className="programme-place">CORK · IRLANDA</span><h3>Inglés + Fútbol con Valencia CF</h3><p>Programa para jóvenes</p></div></Link><Link className="programme-card" href="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-rugby"><div className="programme-photo"><img alt="Jóvenes entrenando rugby en un campo deportivo" decoding="async" loading="lazy" src="/beneficios-empresa/assets/sports-rugby-2026.webp" /><span aria-hidden="true" className="programme-go">↗</span></div><div className="programme-copy"><span className="programme-place">CORK · IRLANDA</span><h3>Inglés + Rugby con Munster Rugby</h3><p>Programa para jóvenes</p></div></Link></div></div></div></section>
 </main><footer className="site-footer" id="contacto">
 <div className="container footer-grid">
 <div className="footer-brand">
-<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="lazy" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
+<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="eager" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
 <p className="footer-mission">Maximizamos la compatibilidad entre estudiantes y escuelas de inglés con una plataforma transparente, confiable y personalizada, que permite tomar decisiones informadas, simplificando todo el proceso de búsqueda, comparación y reserva.</p>
 <nav aria-label="Redes sociales de MatchMyCourse" className="footer-social">
 <a aria-label="Facebook de MatchMyCourse" href="https://www.facebook.com/matchmycourse" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-8h3l.45-4H15V7c0-1.16.3-2 2-2h1V1.45A17 17 0 0 0 15.5 1C12.7 1 11 2.75 11 5.9V9H8v4h3v8z" fill="currentColor" stroke="none" /></svg></a>
@@ -283,7 +245,6 @@ export default function IrlandaPage() {
 <div className="container footer-bottom">© 2026 MatchMyCourse · Todos los derechos reservados.</div>
 </footer>
       <CurrencySelector base="EUR" />
-      <SchoolMediaGallery media={IrlandaSchoolMedia} idPrefix="principalBIrish" />
       <ProgrammeSectionLayout />
       <MicrositeDialogs />
     </div>

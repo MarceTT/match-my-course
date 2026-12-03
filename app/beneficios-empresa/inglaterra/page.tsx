@@ -8,6 +8,8 @@ import ProgrammeSectionLayout from "../components/ProgrammeSectionLayout";
 import "../styles/paises/inglaterra-inglaterra-b.css";
 import "../styles/paises/inglaterra-ces-londres-original.css";
 import "../styles/paises/currency-selector.css";
+import "../styles/page-stability.css";
+import "../styles/header-fixed-countries.css";
 
 /**
  * /beneficios-empresa/inglaterra — ported from the published source, class for
@@ -35,14 +37,14 @@ export const viewport: Viewport = {
 export default function InglaterraPage() {
   return (
     <div className="principal-b-page inglaterra-b-page">
-      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
+      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img loading="eager" alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
 <section className="hero"><div aria-hidden="true" className="blob one"></div><div aria-hidden="true" className="blob two"></div><div aria-hidden="true" className="blob three"></div><div aria-hidden="true" className="blob yellow"></div><div className="container hero-inner"><span className="eyebrow">INGLATERRA · PROGRAMAS INTERNACIONALES</span>
 <h1><span className="hero-title-line">Cursos de inglés en Inglaterra</span><span className="hero-title-line hero-title-line-two accent">y experiencias para jóvenes</span></h1>
 <p>Aprende inglés en Londres con cursos de corta duración y alojamiento, o descubre campamentos y experiencias educativas para jóvenes en distintos destinos de Inglaterra. Compara alternativas y encuentra el programa que se adapta a tus objetivos.</p></div></section>
 <section className="section choose" id="elige"><div aria-hidden="true" className="flight-motif"><svg fill="none" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg"><path d="M4 119C57 143 83 85 128 89S197 127 218 64C224 45 230 36 249 29" stroke="#9CB5F5" strokeDasharray="3 10" strokeLinecap="round" strokeWidth="2.3" /><circle cx="16" cy="120" fill="#D6E5FF" r="6" /><circle cx="169" cy="99" fill="#CFDDFE" r="4.5" /><g stroke="#6C8CEB" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" transform="translate(246 5) rotate(18 21 22)"><path d="M39 6L23 23M39 6L28 37L21 25L9 18L39 6Z" fill="#E8EFFF" /><path d="M21 25L16 36L28 37" fill="#D0E0FF" /></g></svg></div><div className="container"><div className="section-head center"><h2>Elige tu experiencia de inglés en Inglaterra</h2><p>Explora las distintas experiencias educativas disponibles en Inglaterra y descubre nuestras alternativas de inglés para adultos y jóvenes.</p></div><div className="principal-b-categories"><a aria-label="Ir a Inglés de corta duración" className="principal-b-category-card" href="#ingles-corta-duracion"><div className="principal-b-category-photo"><img alt="Calle de Londres decorada con banderas británicas y autobús rojo" decoding="async" height="338" loading="lazy" src="/beneficios-empresa/inglaterra/categoria-ingles-corta-duracion.webp" width="507" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">INGLÉS DE CORTA DURACIÓN</span><h3>Inglés de corta duración</h3><p>Cursos de inglés para mejorar el idioma durante las vacaciones o una estancia breve en Inglaterra.</p></div></a><a aria-label="Ir a Campamentos y experiencias" className="principal-b-category-card" href="#campamentos-experiencias"><div className="principal-b-category-photo"><img alt="Grupo de estudiantes frente al London Eye durante una visita a Londres" decoding="async" height="400" loading="lazy" src="/beneficios-empresa/inglaterra/categoria-campamentos-experiencias.webp" width="600" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">CAMPAMENTOS Y EXPERIENCIAS</span><h3>Campamentos y experiencias</h3><p>Programas educativos que combinan inglés, actividades culturales, excursiones y experiencias internacionales para jóvenes.</p></div></a></div></div></section>
 <section className="section destinations principal-b-auto-section" id="adultos"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">VIVE LA EXPERIENCIA INGLESA</span><h2 id="ingles-corta-duracion">Packs de inglés y <span className="accent">alojamiento en Londres</span></h2><p>Explora cursos de inglés de 2, 3 o 4 semanas en Londres, con opciones de alojamiento en familia anfitriona. Consulta el precio del pack y sus servicios incluidos antes de elegir tu próxima experiencia en Inglaterra.</p></div><div aria-label="Promoción de inglés en Londres" className="principal-b-auto-cards inglaterra-offers-placeholder"><div className="england-ces-offers canada-packs-page"><div className="compact-grid" id="england-ces-grid"><article className="compact-card" data-city="Londres" data-course="Inglés General 15 horas" data-school="london">
 <div className="compact-photo">
-<img alt="Centre of English Studies en Londres" className="compact-cover" loading="lazy" src="/beneficios-empresa/assets/england-vivid.webp" />
+<img decoding="async" alt="Centre of English Studies en Londres" className="compact-cover" loading="lazy" src="/beneficios-empresa/assets/england-vivid.webp" />
 <span className="photo-school">Centre of English Studies · Londres</span>
 </div>
 <div className="compact-content">
@@ -51,7 +53,7 @@ export default function InglaterraPage() {
 <p className="kicker">LONDRES · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" />
+<img decoding="async" loading="lazy" alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" />
 </div>
 <p className="compact-hours">15 horas de inglés por semana</p>
 <div className="compact-prices canada-three-prices">
@@ -98,7 +100,7 @@ export default function InglaterraPage() {
 </main><footer className="site-footer" id="contacto">
 <div className="container footer-grid">
 <div className="footer-brand">
-<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="lazy" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
+<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="eager" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
 <p className="footer-mission">Maximizamos la compatibilidad entre estudiantes y escuelas de inglés con una plataforma transparente, confiable y personalizada, que permite tomar decisiones informadas, simplificando todo el proceso de búsqueda, comparación y reserva.</p>
 <nav aria-label="Redes sociales de MatchMyCourse" className="footer-social">
 <a aria-label="Facebook de MatchMyCourse" href="https://www.facebook.com/matchmycourse" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-8h3l.45-4H15V7c0-1.16.3-2 2-2h1V1.45A17 17 0 0 0 15.5 1C12.7 1 11 2.75 11 5.9V9H8v4h3v8z" fill="currentColor" stroke="none" /></svg></a>

@@ -60,37 +60,23 @@ for (const slug of PAGES) {
     };
   });
 
-  // Open the first gallery and confirm the photo actually loads. The gallery
-  // photos are listed in the source's script, not in the markup, so a check
-  // that only looks at the rendered page cannot see them missing.
-  const gallery = await page.evaluate(async () => {
-    const button = document.querySelector("[data-school] [data-modal='photos']");
-    if (!button) return null;
-    button.click();
-    await new Promise((resolve) => setTimeout(resolve, 600));
-    const image = [...document.querySelectorAll("dialog[open] img")].find((i) =>
-      i.getAttribute("src")
-    );
-    if (!image) return { opened: false };
-    if (!image.complete) {
-      await new Promise((resolve) => {
-        image.addEventListener("load", resolve, { once: true });
-        image.addEventListener("error", resolve, { once: true });
-        setTimeout(resolve, 2000);
-      });
-    }
-    return {
-      opened: true,
-      src: image.getAttribute("src"),
-      loaded: image.complete && image.naturalWidth > 0,
-      thumbs: document.querySelectorAll("dialog[open] [id$='hotoThumbs'] button").length,
-    };
-  });
+  // The school photo/video galleries were retired upstream: the source no
+  // longer ships `data-modal` triggers, the media dialog, or the script behind
+  // them. The check is inverted on purpose — their reappearance would mean a
+  // re-port pulled back content that was deliberately removed.
+  const gallery = await page.evaluate(() => ({
+    triggers: document.querySelectorAll("[data-modal]").length,
+    dialogs: document.querySelectorAll("[id$='ediaDialog']").length,
+    // The offering cards themselves stay; only their galleries are gone.
+    cards: document.querySelectorAll("[data-school]").length,
+  }));
 
   const problems = [];
-  if (gallery && gallery.opened === false) problems.push("gallery did not open");
-  if (gallery?.opened && !gallery.loaded) {
-    problems.push(`gallery photo missing: ${gallery.src}`);
+  if (gallery.triggers > 0) {
+    problems.push(`${gallery.triggers} retired gallery trigger(s) are back`);
+  }
+  if (gallery.dialogs > 0) {
+    problems.push(`${gallery.dialogs} retired media dialog(s) are back`);
   }
   if (!report.currencySelect) problems.push("no currency selector in the header");
   if (report.autoSections && report.sectionsLaidOut !== report.autoSections) {
@@ -114,7 +100,7 @@ for (const slug of PAGES) {
       `sections=${report.sectionsLaidOut}/${report.autoSections} ` +
       `cards=${report.schoolCards} triggers=${report.galleryTriggers} ` +
       `dots=${report.carouselDots} imgs-broken=${report.brokenImages.length} ` +
-      `gallery=${gallery ? (gallery.loaded ? `ok/${gallery.thumbs}` : "BROKEN") : "n/a"}`
+      `cards=${gallery.cards} galleries-removed=${gallery.triggers === 0 && gallery.dialogs === 0}`
   );
   problems.forEach((p) => console.log(`       - ${p}`));
   await page.close();
