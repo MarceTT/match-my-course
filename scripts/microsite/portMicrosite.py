@@ -44,7 +44,10 @@ RENAME = {"class":"className","for":"htmlFor","srcset":"srcSet","tabindex":"tabI
  "minlength":"minLength","spellcheck":"spellCheck","enterkeyhint":"enterKeyHint",
  "inputmode":"inputMode","accesskey":"accessKey","contenteditable":"contentEditable",
  "usemap":"useMap","novalidate":"noValidate","formaction":"formAction",
- "referrerpolicy":"referrerPolicy","allowfullscreen":"allowFullScreen"}
+ "referrerpolicy":"referrerPolicy","allowfullscreen":"allowFullScreen",
+ # Added by the source after the first port; JSX needs the camelCase form.
+ "fetchpriority":"fetchPriority","elementtiming":"elementTiming",
+ "imagesizes":"imageSizes","imagesrcset":"imageSrcSet"}
 NUMERIC = {"tabIndex","colSpan","rowSpan"}
 BOOL = {"hidden","autoplay","muted","loop","playsinline","novalidate","required","defer","async","disabled","checked","open","inert","selected","readonly","multiple","controls","reversed","autofocus"}
 # HTML parsing lowercases tag names, but SVG element names are case-sensitive in

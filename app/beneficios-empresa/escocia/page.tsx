@@ -11,6 +11,8 @@ import "../styles/paises/escocia-ces-edimburgo-original.css";
 import "../styles/paises/escocia-experiencias.css";
 import "../styles/paises/escocia-carrusel-experiencias.css";
 import "../styles/paises/currency-selector.css";
+import "../styles/page-stability.css";
+import "../styles/header-fixed-countries.css";
 
 /**
  * /beneficios-empresa/escocia — ported from the published source, class for
@@ -38,14 +40,14 @@ export const viewport: Viewport = {
 export default function EscociaPage() {
   return (
     <div className="principal-b-page escocia-b-page">
-      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
+      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img loading="eager" alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
 <section className="hero"><div aria-hidden="true" className="blob one"></div><div aria-hidden="true" className="blob two"></div><div aria-hidden="true" className="blob three"></div><div aria-hidden="true" className="blob yellow"></div><div className="container hero-inner"><span className="eyebrow">ESCOCIA · PROGRAMAS INTERNACIONALES</span>
 <h1><span className="hero-title-line">Aprende inglés en Edimburgo</span><span className="hero-title-line hero-title-line-two accent">y descubre Escocia</span></h1>
 <p>Mejora tu inglés en Edimburgo con cursos de corta duración y descubre una ciudad llena de historia y cultura. Conoce los packs de Centre of English Studies con alojamiento y explora las experiencias educativas para jóvenes que ofrecemos en Escocia.</p></div></section>
 <section className="section choose" id="elige"><div aria-hidden="true" className="flight-motif"><svg fill="none" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg"><path d="M4 119C57 143 83 85 128 89S197 127 218 64C224 45 230 36 249 29" stroke="#9CB5F5" strokeDasharray="3 10" strokeLinecap="round" strokeWidth="2.3" /><circle cx="16" cy="120" fill="#D6E5FF" r="6" /><circle cx="169" cy="99" fill="#CFDDFE" r="4.5" /><g stroke="#6C8CEB" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" transform="translate(246 5) rotate(18 21 22)"><path d="M39 6L23 23M39 6L28 37L21 25L9 18L39 6Z" fill="#E8EFFF" /><path d="M21 25L16 36L28 37" fill="#D0E0FF" /></g></svg></div><div className="container"><div className="section-head center"><h2>Encuentra el programa que mejor se adapta a ti</h2><p>Descubre nuestros cursos de inglés y programas para jóvenes en Escocia. Explora las alternativas disponibles en Edimburgo y encuentra una experiencia educativa internacional que se adapte a tus objetivos.</p></div><div className="principal-b-categories"><a aria-label="Ir a Inglés de corta duración" className="principal-b-category-card" href="#ingles-corta-duracion"><div className="principal-b-category-photo"><img alt="Vista del castillo y de la ciudad de Edimburgo" decoding="async" loading="lazy" src="/beneficios-empresa/escocia/experiencias/edimburgo-07.webp" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">INGLÉS DE CORTA DURACIÓN</span><h3>Inglés de corta duración</h3><p>Cursos de inglés para mejorar el idioma durante tus vacaciones o una estancia breve en Escocia.</p></div></a><a aria-label="Ir a Campamentos y experiencias" className="principal-b-category-card" href="#jovenes"><div className="principal-b-category-photo"><img alt="Celebración y actividad grupal en Centre of English Studies Edinburgh" decoding="async" loading="lazy" src="/beneficios-empresa/escocia/ces-edinburgh-burns-celebration.webp" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">CAMPAMENTOS Y EXPERIENCIAS</span><h3>Campamentos y experiencias</h3><p>Programas de inglés para jóvenes que combinan aprendizaje, actividades culturales y experiencias internacionales.</p></div></a></div></div></section>
 <section className="section destinations principal-b-auto-section" id="adultos"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">VIVE LA EXPERIENCIA ESCOCESA</span><h2 id="ingles-corta-duracion">Packs de 2 a 4 semanas <span className="accent">con alojamiento en Edimburgo</span></h2><p>Elige una estancia de 2, 3 o 4 semanas en Centre of English Studies, Edimburgo. El pack combina clases de inglés general y alojamiento en familia anfitriona; consulta el desglose de tarifas, horarios y servicios incluidos antes de reservar.</p></div><div aria-label="Promoción de inglés en Edimburgo" className="principal-b-auto-cards inglaterra-offers-placeholder"><div className="england-ces-offers canada-packs-page"><div className="compact-grid" id="england-ces-grid"><article className="compact-card" data-city="Edimburgo" data-course="Inglés General 15 horas" data-school="edinburgh">
 <div className="compact-photo">
-<img alt="Centre of English Studies en Edimburgo" className="compact-cover" loading="lazy" src="/beneficios-empresa/assets/scotland-vivid.webp" />
+<img decoding="async" alt="Centre of English Studies en Edimburgo" className="compact-cover" loading="lazy" src="/beneficios-empresa/assets/scotland-vivid.webp" />
 <span className="photo-school">Centre of English Studies · Edimburgo</span>
 </div>
 <div className="compact-content">
@@ -54,7 +56,7 @@ export default function EscociaPage() {
 <p className="kicker">EDIMBURGO · INGLÉS GENERAL</p>
 <h3>Curso + Alojamiento</h3>
 </div>
-<img alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" />
+<img decoding="async" loading="lazy" alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" />
 </div>
 <p className="compact-hours">15 horas de inglés por semana</p>
 <div className="compact-prices canada-three-prices">
@@ -118,7 +120,7 @@ export default function EscociaPage() {
 </main><footer className="site-footer" id="contacto">
 <div className="container footer-grid">
 <div className="footer-brand">
-<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="lazy" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
+<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="eager" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
 <p className="footer-mission">Maximizamos la compatibilidad entre estudiantes y escuelas de inglés con una plataforma transparente, confiable y personalizada, que permite tomar decisiones informadas, simplificando todo el proceso de búsqueda, comparación y reserva.</p>
 <nav aria-label="Redes sociales de MatchMyCourse" className="footer-social">
 <a aria-label="Facebook de MatchMyCourse" href="https://www.facebook.com/matchmycourse" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-8h3l.45-4H15V7c0-1.16.3-2 2-2h1V1.45A17 17 0 0 0 15.5 1C12.7 1 11 2.75 11 5.9V9H8v4h3v8z" fill="currentColor" stroke="none" /></svg></a>

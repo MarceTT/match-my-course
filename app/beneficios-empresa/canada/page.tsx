@@ -3,27 +3,25 @@ import Link from "next/link";
 
 import CurrencySelector from "../components/CurrencySelector";
 import MicrositeDialogs from "../components/MicrositeDialogs";
-import SchoolMediaGallery from "../components/SchoolMediaGallery";
 import ProgrammeSectionLayout from "../components/ProgrammeSectionLayout";
-
-import { CanadaSchoolMedia } from "../data/schoolMedia";
 
 import "../styles/paises/canada-canada-b.css";
 import "../styles/paises/canada-ces-canada-original.css";
 import "../styles/paises/currency-selector.css";
 import "../styles/paises/canada-inline.css";
+import "../styles/page-stability.css";
+import "../styles/header-fixed-countries.css";
 
 /**
  * /beneficios-empresa/canada — ported from the published source, class for
- * class, against its own stylesheets. Re-port with
- * `scripts/microsite/portMicrosite.py`; the source changes often.
+ * class. Re-port with `scripts/microsite/portMicrosite.py`.
  *
- * The source page's body classes move onto the wrapper below, since the
- * microsite cannot style the shared <body>.
+ * The school photo/video galleries were removed upstream and are gone here too:
+ * the source no longer ships `data-modal` triggers, the media dialog, or the
+ * script that drove them.
  *
- * Behaviour the source loads as external scripts is supplied by components:
- * the currency converter, the offerings reflow, and the contact dialog, which
- * replaces the Netlify form and posts to our own backend.
+ * `page-stability.css` and `header-fixed-countries.css` are adapted rather than
+ * copied — see their headers.
  */
 
 export const metadata: Metadata = {
@@ -39,16 +37,16 @@ export const viewport: Viewport = {
 export default function CanadaPage() {
   return (
     <div className="principal-b-page canada-b-page">
-      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
+      <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img loading="eager" alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
 <section className="hero"><div aria-hidden="true" className="blob one"></div><div aria-hidden="true" className="blob two"></div><div aria-hidden="true" className="blob three"></div><div aria-hidden="true" className="blob yellow"></div><div className="container hero-inner"><span className="eyebrow">CANADÁ · PROGRAMAS INTERNACIONALES</span>
 <h1><span className="hero-title-line">Cursos de inglés en Canadá</span><span className="hero-title-line hero-title-line-two accent">para adultos y jóvenes</span></h1>
 <p>Descubre diferentes formas de aprender inglés en Canadá, desde cursos de corta duración hasta experiencias educativas internacionales para jóvenes. Explora nuestras alternativas en ciudades como Toronto y Vancouver, mejora tu inglés y disfruta de un país reconocido por su diversidad cultural, sus grandes ciudades y sus impresionantes paisajes naturales.</p></div></section>
 <section className="section choose" id="elige"><div aria-hidden="true" className="flight-motif"><svg fill="none" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg"><path d="M4 119C57 143 83 85 128 89S197 127 218 64C224 45 230 36 249 29" stroke="#9CB5F5" strokeDasharray="3 10" strokeLinecap="round" strokeWidth="2.3" /><circle cx="16" cy="120" fill="#D6E5FF" r="6" /><circle cx="169" cy="99" fill="#CFDDFE" r="4.5" /><g stroke="#6C8CEB" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" transform="translate(246 5) rotate(18 21 22)"><path d="M39 6L23 23M39 6L28 37L21 25L9 18L39 6Z" fill="#E8EFFF" /><path d="M21 25L16 36L28 37" fill="#D0E0FF" /></g></svg></div><div className="container"><div className="section-head center"><h2>¿Qué curso de inglés buscas en Canadá?</h2><p>Explora las distintas experiencias educativas disponibles en Canadá y descubre nuestras alternativas de inglés para adultos y jóvenes.</p></div><div className="principal-b-categories"><a aria-label="Ir a Inglés de corta duración" className="principal-b-category-card" href="#ingles-corta-duracion"><div className="principal-b-category-photo"><img alt="Vista de Toronto, Canadá" decoding="async" height="750" loading="lazy" src="/beneficios-empresa/canada/toronto-00.webp" width="1000" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">ADULTOS Y JÓVENES</span><h3>Inglés de corta duración</h3><p>Cursos de inglés para mejorar el idioma durante tus vacaciones o una estancia breve en Canadá.</p></div></a><a aria-label="Ir a Campamentos y experiencias" className="principal-b-category-card" href="#campamentos-experiencias"><div className="principal-b-category-photo"><img alt="Vista de Vancouver, Canadá" decoding="async" height="750" loading="lazy" src="/beneficios-empresa/canada/vancouver-00.webp" width="1000" /><span aria-hidden="true" className="principal-b-category-arrow">↗</span></div><div className="principal-b-category-body"><span className="principal-b-category-tag">ADULTOS Y JÓVENES</span><h3>Campamentos y experiencias</h3><p>Programas educativos que combinan inglés, actividades culturales, excursiones y experiencias internacionales para jóvenes.</p></div></a></div></div></section>
 <section className="section destinations principal-b-auto-section" id="adultos"><div className="container"><div className="principal-b-auto-layout"><div className="section-head"><span className="eyebrow">VIVE LA EXPERIENCIA CANADIENSE</span><h2 id="ingles-corta-duracion">Cursos de inglés en Toronto y Vancouver <span className="accent">con alojamiento</span></h2><p>Compara cursos de inglés en Toronto y Vancouver con packs de 2, 3 y 4 semanas que incluyen alojamiento. Revisa las alternativas de Centre of English Studies y elige una experiencia para mejorar tu inglés durante tus vacaciones o una estancia breve en Canadá.</p></div><div className="principal-b-auto-cards canada-offers"><div className="canada-ces-offers canada-packs-page"><div className="compact-grid" id="canada-b-pack-grid">
 <article className="compact-card" data-city="Toronto" data-course="Inglés General 15 horas" data-school="toronto">
-<div className="compact-photo"><img alt="Centre of English Studies en Toronto" className="compact-cover" loading="lazy" src="/beneficios-empresa/canada/toronto-00.webp" /><span className="photo-school">Centre of English Studies · Toronto</span></div>
+<div className="compact-photo"><img decoding="async" alt="Centre of English Studies en Toronto" className="compact-cover" loading="lazy" src="/beneficios-empresa/canada/toronto-00.webp" /><span className="photo-school">Centre of English Studies · Toronto</span></div>
 <div className="compact-content">
-<div className="compact-heading"><div><p className="kicker">TORONTO · INGLÉS GENERAL</p><h3>Curso + Alojamiento</h3></div><img alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" /></div>
+<div className="compact-heading"><div><p className="kicker">TORONTO · INGLÉS GENERAL</p><h3>Curso + Alojamiento</h3></div><img decoding="async" loading="lazy" alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" /></div>
 <p className="compact-hours">15 horas de inglés por semana</p>
 <div className="compact-prices canada-three-prices"><div><strong>$3.020</strong><span>2 semanas</span></div><div><strong>$4.045</strong><span>3 semanas</span></div><div><strong>$5.070</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer de aeropuerto, alojamiento en residencia de estudiantes y comidas incluidos. Materiales y seguro médico no incluidos.</p><p className="currency-caption">• <em>Los precios se encuentran en dólares canadienses.</em></p>
 <details className="program-details"><summary>Ver detalles del programa <span aria-hidden="true" className="chevron">⌄</span></summary>
@@ -71,16 +69,16 @@ export default function CanadaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos los materiales del curso y el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en dólares canadienses (CAD). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions"><button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button></div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20Centre%20of%20English%20Studies%20en%20Toronto%20que%20se%20cursa%20en%20Canad%C3%A1.">Consultar este programa →</a>
 </div>
 </details>
 </div>
 </article>
 <article className="compact-card" data-city="Vancouver" data-course="Inglés General 15 horas" data-school="vancouver">
-<div className="compact-photo"><img alt="Centre of English Studies en Vancouver" className="compact-cover" loading="lazy" src="/beneficios-empresa/canada/vancouver-00.webp" /><span className="photo-school">Centre of English Studies · Vancouver</span></div>
+<div className="compact-photo"><img decoding="async" alt="Centre of English Studies en Vancouver" className="compact-cover" loading="lazy" src="/beneficios-empresa/canada/vancouver-00.webp" /><span className="photo-school">Centre of English Studies · Vancouver</span></div>
 <div className="compact-content">
-<div className="compact-heading"><div><p className="kicker">VANCOUVER · INGLÉS GENERAL</p><h3>Curso + Alojamiento</h3></div><img alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" /></div>
+<div className="compact-heading"><div><p className="kicker">VANCOUVER · INGLÉS GENERAL</p><h3>Curso + Alojamiento</h3></div><img decoding="async" loading="lazy" alt="Logo Centre of English Studies" className="compact-logo compact-logo-badge" src="/beneficios-empresa/canada/ces-logo-badge.png" /></div>
 <p className="compact-hours">15 horas de inglés por semana</p>
 <div className="compact-prices canada-three-prices"><div><strong>$3.205</strong><span>2 semanas</span></div><div><strong>$4.305</strong><span>3 semanas</span></div><div><strong>$5.405</strong><span>4 semanas</span></div></div><p className="price-exclusion-note">Precio total del pack: curso de inglés, matrícula, transfer de aeropuerto, alojamiento en residencia de estudiantes y comidas incluidos. Materiales y seguro médico no incluidos.</p><p className="currency-caption">• <em>Los precios se encuentran en dólares canadienses.</em></p>
 <details className="program-details"><summary>Ver detalles del programa <span aria-hidden="true" className="chevron">⌄</span></summary>
@@ -103,7 +101,7 @@ export default function CanadaPage() {
 <p><strong>Beneficio por convenio con MatchMyCourse:</strong> si tienes un convenio, te regalamos los materiales del curso y el seguro médico, sin costo adicional.</p>
 <p className="pack-total-note">Precios expresados en dólares canadienses (CAD). Valores sujetos a disponibilidad y confirmación antes de reservar.</p>
 </div>
-<div className="media-actions"><button className="media-action" data-modal="photos" type="button">Ver imágenes de la escuela <span aria-hidden="true">↗</span></button></div>
+
 <a className="contact-action" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Curso%20%2B%20Alojamiento%20de%20Centre%20of%20English%20Studies%20en%20Vancouver%20que%20se%20cursa%20en%20Canad%C3%A1.">Consultar este programa →</a>
 </div>
 </details>
@@ -112,7 +110,7 @@ export default function CanadaPage() {
 </main><footer className="site-footer" id="contacto">
 <div className="container footer-grid">
 <div className="footer-brand">
-<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="lazy" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
+<a aria-label="MatchMyCourse, volver al inicio" className="footer-logo" href="#inicio"><img alt="MatchMyCourse" height="58" loading="eager" src="/beneficios-empresa/assets/logo.png" width="215" /></a>
 <p className="footer-mission">Maximizamos la compatibilidad entre estudiantes y escuelas de inglés con una plataforma transparente, confiable y personalizada, que permite tomar decisiones informadas, simplificando todo el proceso de búsqueda, comparación y reserva.</p>
 <nav aria-label="Redes sociales de MatchMyCourse" className="footer-social">
 <a aria-label="Facebook de MatchMyCourse" href="https://www.facebook.com/matchmycourse" rel="noopener noreferrer" target="_blank" title="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-8h3l.45-4H15V7c0-1.16.3-2 2-2h1V1.45A17 17 0 0 0 15.5 1C12.7 1 11 2.75 11 5.9V9H8v4h3v8z" fill="currentColor" stroke="none" /></svg></a>
@@ -131,35 +129,7 @@ export default function CanadaPage() {
 </div>
 <div className="container footer-bottom">© 2026 MatchMyCourse · Todos los derechos reservados.</div>
 </footer>
-<dialog aria-labelledby="modalTitle" className="media-dialog" id="mediaDialog">
-<div className="modal-top">
-<div>
-<p className="modal-eyebrow" id="modalEyebrow">ESCUELA</p>
-<h2 id="modalTitle">Galería de la escuela</h2>
-</div>
-<button aria-label="Cerrar ventana" className="modal-close" id="closeModal" type="button">×</button>
-</div>
-<div className="modal-photos" hidden={true} id="modalPhotos">
-<figure>
-<img alt="Fotografía de la escuela" id="galleryImage" />
-<figcaption>
-<span id="galleryCaption"></span>
-<span id="galleryCount"></span>
-</figcaption>
-</figure>
-<div className="photo-navigation">
-<button id="prevPhoto" type="button">← Anterior</button>
-<button id="nextPhoto" type="button">Siguiente →</button>
-</div>
-<div aria-label="Seleccionar fotografía" className="photo-thumbs" id="photoThumbs"></div>
-</div>
-<div hidden={true} id="modalVideo">
-<div className="video-holder" id="videoHolder"></div>
-<p className="video-note" id="videoNote">Video de la escuela.</p>
-</div>
-</dialog>
       <CurrencySelector base="CAD" />
-      <SchoolMediaGallery media={CanadaSchoolMedia} />
       <ProgrammeSectionLayout />
       <MicrositeDialogs />
     </div>

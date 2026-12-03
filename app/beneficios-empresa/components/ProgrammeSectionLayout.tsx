@@ -18,6 +18,17 @@ import { useEffect } from "react";
  *
  * Visibility is recomputed on mutations and on resize, because a CSS or hidden
  * filter can change which cards show without the markup changing.
+ *
+ * It also absorbs the source's `page-stability.js`, which re-syncs the same
+ * attributes on `pageshow`, `popstate` and `visibilitychange`. Those cover the
+ * case the source set out to fix: coming back from a programme page with the
+ * browser's Back button, or returning to a restored tab, left the card layout
+ * computed for a stale card count — so backgrounds, decorative circles and
+ * cards changed appearance between visits to the same page.
+ *
+ * Kept here rather than as a second component: two effects writing the same two
+ * data attributes would race, and the source's own script does exactly this
+ * work.
  */
 const CARD_SELECTOR =
   ":scope > .programme-card, :scope > .long-card, :scope > .principal-b-city-card, :scope > .principal-b-work-feature-action";
@@ -88,9 +99,21 @@ export default function ProgrammeSectionLayout() {
     update();
     window.addEventListener("resize", schedule, { passive: true });
 
+    // From the source's page-stability.js: re-sync without touching the DOM or
+    // the scroll position.
+    const onVisibility = () => {
+      if (!document.hidden) schedule();
+    };
+    window.addEventListener("pageshow", schedule);
+    window.addEventListener("popstate", schedule);
+    document.addEventListener("visibilitychange", onVisibility);
+
     return () => {
       observer.disconnect();
       window.removeEventListener("resize", schedule);
+      window.removeEventListener("pageshow", schedule);
+      window.removeEventListener("popstate", schedule);
+      document.removeEventListener("visibilitychange", onVisibility);
     };
   }, []);
 

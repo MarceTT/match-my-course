@@ -1,0 +1,63 @@
+/* Ported from the source's `header-fixed-countries.css`.
+ *
+ * ADAPTED, not copied: the source targets `body.principal-b-page`, because it
+ * is a static site and puts that class on the <body>. Here the microsite is one
+ * route segment of a larger app and cannot style the shared <body>, so the
+ * class lives on a wrapper <div>. Every `body.principal-b-page` selector is
+ * rewritten to `.principal-b-page`, and the direct-child combinators that
+ * depended on the body being the parent are preserved against the wrapper.
+ *
+ * Without that rewrite these rules match nothing and the fix silently does not
+ * apply.
+ */
+
+
+.mmc-microsite:has(.principal-b-page > header.site-header){
+  scroll-padding-top: 108px;
+}
+.mmc-microsite .principal-b-page:has(> header.site-header){
+  padding-top: 92px !important;
+}
+.mmc-microsite .principal-b-page > header.site-header.container{
+  position: fixed !important;
+  inset: 0 auto auto 50% !important;
+  transform: translateX(-50%) !important;
+  width: min(1160px, calc(100% - 48px)) !important;
+  max-width: none !important;
+  height: 92px !important;
+  min-height: 92px !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 10000 !important;
+  background: #fff !important;
+  box-shadow: 0 2px 13px rgba(16,42,80,.08) !important;
+  isolation: isolate !important;
+}
+.mmc-microsite .principal-b-page > header.site-header.container::before{
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  background: #fff;
+  box-shadow: 0 2px 13px rgba(16,42,80,.08);
+  z-index: -1;
+  pointer-events: none;
+}
+@media (max-width:660px) {
+  .mmc-microsite:has(.principal-b-page > header.site-header){
+    scroll-padding-top: 88px;
+  }
+  .mmc-microsite .principal-b-page:has(> header.site-header){
+    padding-top: 74px !important;
+  }
+  .mmc-microsite .principal-b-page > header.site-header.container{
+    width: calc(100% - 24px) !important;
+    height: 74px !important;
+    min-height: 74px !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+  }
+}

@@ -14,6 +14,7 @@ import "./styles/como-funciona-matchmycourse.css";
 import "./styles/empresas-colegios.css";
 import "./styles/portada-fondo-unificado.css";
 import "./styles/portada-fondo-estilo-irlanda.css";
+import "./styles/page-stability.css";
 
 /**
  * /beneficios-empresa — the microsite landing.
