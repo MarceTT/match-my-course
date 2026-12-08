@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function iorCentreOfEnglishStudiesInglesActividadesPage() {
   return (
-    <div className="mmc-canada-junior-centre-of-english-studies-ingles-actividades">
+    <div className="mmc-canada-junior-centre-of-english-studies-ingles-actividades mmc-theme-emerald">
       <div className="canada-junior-page">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/canada#campamentos-experiencias">← Volver a Canadá</Link></header>
 <main><section className="hero" data-hero-photo="" style={{'--hero-image': 'url(\'/beneficios-empresa/canada/junior/media/portada-ingles-actividades.webp\')'} as CSSProperties}><div className="hero-overlay"></div><div className="hero-copy"><nav aria-label="Ruta de navegación" className="breadcrumb"><Link href="/beneficios-empresa/canada">Canadá</Link><span aria-hidden="true">/</span><span>Programas Junior</span><span aria-hidden="true">/</span><span>Inglés + Actividades</span></nav><span className="eyebrow">PROGRAMAS JUNIOR · CANADÁ</span><h1>Cursos de inglés y actividades para jóvenes en Canadá</h1><p>Descubre los programas junior de inglés y actividades de Centre of English Studies (CES) en Toronto y Vancouver, con alternativas de alojamiento y actividades para jóvenes.</p><a className="action" href="#programas">Conoce los programas ↓</a></div></section>

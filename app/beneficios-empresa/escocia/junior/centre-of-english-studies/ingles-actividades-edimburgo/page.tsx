@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 export default function OfEnglishStudiesInglesActividadesEdimburgoPage() {
   return (
-    <div className="mmc-escocia-junior-centre-of-english-studies-ingles-actividades-edimburgo">
+    <div className="mmc-escocia-junior-centre-of-english-studies-ingles-actividades-edimburgo mmc-theme-emerald">
       <div className="ces-edinburgh">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/escocia#jovenes">← Volver a Escocia</Link></header>
 <main>

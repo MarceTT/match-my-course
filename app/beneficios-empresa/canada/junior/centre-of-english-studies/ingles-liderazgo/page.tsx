@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function uniorCentreOfEnglishStudiesInglesLiderazgoPage() {
   return (
-    <div className="mmc-canada-junior-centre-of-english-studies-ingles-liderazgo">
+    <div className="mmc-canada-junior-centre-of-english-studies-ingles-liderazgo mmc-theme-emerald">
       <div className="canada-junior-page">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/canada#campamentos-experiencias">← Volver a Canadá</Link></header>
 <main><section className="hero" data-hero-photo="" style={{'--hero-image': 'url(\'/beneficios-empresa/canada/junior/media/portada-liderazgo.webp\')'} as CSSProperties}><div className="hero-overlay"></div><div className="hero-copy"><nav aria-label="Ruta de navegación" className="breadcrumb"><Link href="/beneficios-empresa/canada">Canadá</Link><span aria-hidden="true">/</span><span>Programas Junior</span><span aria-hidden="true">/</span><span>Inglés + Liderazgo</span></nav><span className="eyebrow">PROGRAMAS JUNIOR · CANADÁ</span><h1>Programas de inglés y liderazgo para jóvenes en Canadá</h1><p>Explora los programas de inglés y liderazgo de Centre of English Studies (CES) en Toronto y Vancouver. Una experiencia para jóvenes que combina aprendizaje del idioma y actividades de liderazgo.</p><a className="action" href="#programas">Conoce los programas ↓</a></div></section>

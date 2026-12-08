@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 export default function eraldCulturalInstituteSandfordParkSchoolPage() {
   return (
-    <div className="mmc-irlanda-junior-emerald-cultural-institute-sandford-park-school">
+    <div className="mmc-irlanda-junior-emerald-cultural-institute-sandford-park-school mmc-theme-emerald">
       <header className="navbar">
 <Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link>
 <Link className="back" href="/beneficios-empresa">← Volver a programas</Link>
