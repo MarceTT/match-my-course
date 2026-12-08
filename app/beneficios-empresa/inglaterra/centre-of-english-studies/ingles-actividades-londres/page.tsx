@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 export default function reOfEnglishStudiesInglesActividadesLondresPage() {
   return (
-    <div className="mmc-inglaterra-centre-of-english-studies-ingles-actividades-londres">
+    <div className="mmc-inglaterra-centre-of-english-studies-ingles-actividades-londres mmc-theme-emerald">
       <div className="ces-london">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/inglaterra#jovenes">← Volver a Inglaterra</Link></header>
 <main>

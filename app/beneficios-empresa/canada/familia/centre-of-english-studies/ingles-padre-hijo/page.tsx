@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function miliaCentreOfEnglishStudiesInglesPadreHijoPage() {
   return (
-    <div className="mmc-canada-familia-centre-of-english-studies-ingles-padre-hijo">
+    <div className="mmc-canada-familia-centre-of-english-studies-ingles-padre-hijo mmc-theme-emerald">
       <div className="canada-junior-page">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/canada#campamentos-experiencias">← Volver a Canadá</Link></header>
 <main><section className="hero" data-hero-photo="" style={{'--hero-image': 'url(\'/beneficios-empresa/canada/junior/media/portada-padre-hijo.webp\')'} as CSSProperties}><div className="hero-overlay"></div><div className="hero-copy"><nav aria-label="Ruta de navegación" className="breadcrumb"><Link href="/beneficios-empresa/canada">Canadá</Link><span aria-hidden="true">/</span><span>Programas familiares</span><span aria-hidden="true">/</span><span>Inglés para padres e hijos</span></nav><span className="eyebrow">PROGRAMAS FAMILIARES · CANADÁ</span><h1>Curso de inglés para padres e hijos en Toronto, Canadá</h1><p>Vive una experiencia educativa con tu hijo en Toronto, Canadá. Conoce el programa de inglés para padres e hijos de Centre of English Studies (CES).</p><a className="action" href="#programas">Conoce el programa ↓</a></div></section>
