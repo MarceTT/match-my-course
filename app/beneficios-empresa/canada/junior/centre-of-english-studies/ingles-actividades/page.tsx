@@ -29,7 +29,8 @@ export const viewport: Viewport = {
 
 export default function iorCentreOfEnglishStudiesInglesActividadesPage() {
   return (
-    <div className="canada-junior-page">
+    <div className="mmc-canada-junior-centre-of-english-studies-ingles-actividades">
+      <div className="canada-junior-page">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/canada#campamentos-experiencias">← Volver a Canadá</Link></header>
 <main><section className="hero" data-hero-photo="" style={{'--hero-image': 'url(\'/beneficios-empresa/canada/junior/media/portada-ingles-actividades.webp\')'} as CSSProperties}><div className="hero-overlay"></div><div className="hero-copy"><nav aria-label="Ruta de navegación" className="breadcrumb"><Link href="/beneficios-empresa/canada">Canadá</Link><span aria-hidden="true">/</span><span>Programas Junior</span><span aria-hidden="true">/</span><span>Inglés + Actividades</span></nav><span className="eyebrow">PROGRAMAS JUNIOR · CANADÁ</span><h1>Cursos de inglés y actividades para jóvenes en Canadá</h1><p>Descubre los programas junior de inglés y actividades de Centre of English Studies (CES) en Toronto y Vancouver, con alternativas de alojamiento y actividades para jóvenes.</p><a className="action" href="#programas">Conoce los programas ↓</a></div></section>
 <section className="wrap intro" id="programas"><div><span className="kicker">INGLÉS + ACTIVIDADES</span><h2>Programas junior de inglés y actividades en Toronto y Vancouver</h2><p>Explora los programas junior de inglés y actividades de Centre of English Studies (CES) en Toronto y Vancouver. Compara las opciones de alojamiento, edades, clases y excursiones para elegir la experiencia más adecuada.</p></div></section>
@@ -43,6 +44,7 @@ export default function iorCentreOfEnglishStudiesInglesActividadesPage() {
 <section className="wrap closing"><div><span className="kicker">MATCHMYCOURSE</span><h2>¿Quieres conocer las condiciones de este programa?</h2><p>Podemos ayudarte a solicitar información sobre las alternativas de Vancouver y Toronto antes de tomar una decisión.</p></div><a aria-label="Consultar por WhatsApp: Inglés + Actividades de CES" className="jr-contact-btn" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Ingl%C3%A9s%20%2B%20Actividades%20de%20CES%20que%20se%20cursa%20en%20Canad%C3%A1.">Solicitar información →</a></section></main>
 <footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa/canada">Volver a Canadá</Link></footer>
       <MicrositeDialogs />
+      </div>
     </div>
   );
 }

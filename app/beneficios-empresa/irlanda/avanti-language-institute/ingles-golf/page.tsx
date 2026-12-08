@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function IrlandaAvantiLanguageInstituteInglesGolfPage() {
   return (
-    <>
+    <div className="mmc-irlanda-avanti-language-institute-ingles-golf">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa">← Volver a programas</Link></header>
 <main>
 <section className="hero"><img alt="Campo de golf verde en un día soleado" className="hero-image" src="/beneficios-empresa/irlanda/avanti-language-institute/ingles-golf/media/golf-hero.webp" /><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">NAAS · IRLANDA · AVANTI LANGUAGE INSTITUTE</span><h1>Aprende inglés y practica golf<br /><em>en Naas, Irlanda</em></h1><p>Estudia inglés con Avanti Language Institute y aprovecha tu estancia en Naas, condado de Kildare, para disfrutar del golf. Descubre alternativas para adultos y jóvenes.</p><a className="action" href="#programas">Descubre los programas ↓</a></div></section>
@@ -50,6 +50,6 @@ export default function IrlandaAvantiLanguageInstituteInglesGolfPage() {
 <p className="wrap lastnote">* Precios de referencia del programa 2027, sujetos a disponibilidad y confirmación. En adultos, el precio desde €930 incluye el curso de inglés, alojamiento, matrícula, materiales y gestiones indicadas; las clases particulares y rondas de golf se pagan por separado. En jóvenes, la propuesta de €2.530 corresponde al programa de dos semanas descrito, con golf y actividades incluidas.</p></main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <ProgramModeTabs />
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

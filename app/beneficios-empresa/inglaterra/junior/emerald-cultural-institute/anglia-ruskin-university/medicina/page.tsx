@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 export default function ralInstituteAngliaRuskinUniversityMedicinaPage() {
   return (
-    <>
+    <div className="mmc-inglaterra-junior-emerald-cultural-institute-anglia-ruskin-university-medicina">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa">← Volver a programas</Link></header>
 <main>
 <section className="hero"><img alt="Fachada de Anglia Ruskin University" className="hero-image" src="/beneficios-empresa/inglaterra/junior/emerald-cultural-institute/anglia-ruskin-university/medicina/media/hero.webp" /><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">CHELMSFORD · INGLATERRA · EMERALD CULTURAL INSTITUTE</span><h1>Medicina e inglés para jóvenes en Chelmsford</h1><p>Explora un programa de verano de Emerald Cultural Institute para jóvenes desde 14 años en Anglia Ruskin University, Chelmsford. Combina clases de inglés con talleres de medicina y actividades prácticas en un entorno universitario.</p><a className="action" href="#programas">Descubre el programa ↓</a></div></section>
@@ -54,6 +54,6 @@ export default function ralInstituteAngliaRuskinUniversityMedicinaPage() {
 <p className="wrap lastnote">* Información construida a partir del PDF del programa Discover London + Medicine y de las fotografías compartidas para el prototipo.</p>
 </main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 
 export default function eraldCulturalInstituteSandfordParkSchoolPage() {
   return (
-    <>
+    <div className="mmc-irlanda-junior-emerald-cultural-institute-sandford-park-school">
       <header className="navbar">
 <Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link>
 <Link className="back" href="/beneficios-empresa">← Volver a programas</Link>
@@ -176,6 +176,6 @@ export default function eraldCulturalInstituteSandfordParkSchoolPage() {
 </main>
 <footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 
 export default function landaJuniorCorkEnglishCollegeInglesRugbyPage() {
   return (
-    <>
+    <div className="mmc-irlanda-junior-cork-english-college-ingles-rugby">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa">← Volver a programas</Link></header><main>
 <section className="hero"><img alt="Imagen del programa de inglés y rugby para jóvenes en Cork" className="hero-image" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-rugby/media/hero.webp" /><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">CORK · IRLANDA · CORK ENGLISH COLLEGE</span><h1>Inglés y rugby en Cork<br /><em>para jóvenes de 13 a 16 años</em></h1><p>Cork English College combina clases de inglés con entrenamiento de rugby dirigido por entrenadores profesionales de Munster Rugby Academy. Una experiencia para desarrollar el idioma, el trabajo en equipo y la confianza.</p><a className="action" href="#programas">Descubre los programas ↓</a></div></section>
 <section className="wrap intro" id="programas"><div><span className="kicker">PROGRAMA PARA JÓVENES · VERANO</span><h2>Dos opciones de alojamiento para vivir el verano en Cork</h2><p>Este campamento de verano combina el aprendizaje del inglés con cinco tardes semanales de entrenamiento de rugby junto a Munster Rugby. Está dirigido a adolescentes de 13 a 16 años y ofrece dos alternativas: residencia estudiantil o alojamiento con familia anfitriona en Cork, Irlanda.</p></div><div className="logo-school"><div className="club-pair"><img alt="Cork English College" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-rugby/media/cec-logo.png" /><img alt="Munster Rugby" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-rugby/media/club-logo.png" /></div></div></section>
@@ -57,6 +57,6 @@ export default function landaJuniorCorkEnglishCollegeInglesRugbyPage() {
 <p className="wrap lastnote">Tarifas y fechas del brochure de verano 2026 de Cork English College. Las actividades, excursiones, horarios, precios y disponibilidad están sujetos a confirmación.</p></main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <ProgramModeTabs />
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

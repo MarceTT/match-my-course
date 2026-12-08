@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function rlandaJuniorCorkEnglishCollegeInglesGolfPage() {
   return (
-    <>
+    <div className="mmc-irlanda-junior-cork-english-college-ingles-golf">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa">← Volver a programas</Link></header><main>
 <section className="hero"><img alt="Campo de golf en Fota Island, Cork, Irlanda" className="hero-image" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-golf/media/fota-hero.webp" /><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">CORK · IRLANDA · CORK ENGLISH COLLEGE</span><h1>Inglés y golf para jóvenes<br /><em>en Cork, Irlanda</em></h1><p>Vive un verano diferente en Cork: clases de inglés y entrenamiento de golf en Fota Golf Academy, acompañados de nuevas amistades y experiencias en Irlanda.</p><a className="action" href="#programas">Descubre los programas ↓</a></div></section>
 <section className="wrap intro" id="programas"><div><span className="kicker">INGLÉS + GOLF · VERANO PARA JÓVENES</span><h2>Dos formas de disfrutar un verano de inglés y deporte</h2><p>Pensado para adolescentes de 11 a 17 años, este campamento de verano combina clases de inglés de Cork English College con cuatro tardes semanales de golf en Fota Golf Academy. Puedes elegir entre residencia estudiantil o alojamiento con una familia anfitriona en Cork, Irlanda.</p></div><div className="logo-school"><img alt="Logo Cork English College" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-golf/media/cec-logo.png" /></div></section>
@@ -55,6 +55,6 @@ export default function rlandaJuniorCorkEnglishCollegeInglesGolfPage() {
 </main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <ProgramModeTabs />
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }
