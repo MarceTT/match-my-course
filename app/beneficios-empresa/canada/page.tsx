@@ -36,7 +36,8 @@ export const viewport: Viewport = {
 
 export default function CanadaPage() {
   return (
-    <div className="principal-b-page canada-b-page">
+    <div className="mmc-canada">
+      <div className="principal-b-page canada-b-page">
       <header className="site-header container"><Link aria-label="MatchMyCourse, volver a la portada de Beneficios" className="brand" href="/beneficios-empresa"><img loading="eager" alt="MatchMyCourse" height="58" src="/beneficios-empresa/assets/logo.png" width="216" /></Link></header><main id="inicio">
 <section className="hero"><div aria-hidden="true" className="blob one"></div><div aria-hidden="true" className="blob two"></div><div aria-hidden="true" className="blob three"></div><div aria-hidden="true" className="blob yellow"></div><div className="container hero-inner"><span className="eyebrow">CANADÁ · PROGRAMAS INTERNACIONALES</span>
 <h1><span className="hero-title-line">Cursos de inglés en Canadá</span><span className="hero-title-line hero-title-line-two accent">para adultos y jóvenes</span></h1>
@@ -132,6 +133,7 @@ export default function CanadaPage() {
       <CurrencySelector base="CAD" />
       <ProgrammeSectionLayout />
       <MicrositeDialogs />
+      </div>
     </div>
   );
 }

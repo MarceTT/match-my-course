@@ -27,7 +27,8 @@ export const viewport: Viewport = {
 
 export default function reOfEnglishStudiesInglesActividadesLondresPage() {
   return (
-    <div className="ces-london">
+    <div className="mmc-inglaterra-centre-of-english-studies-ingles-actividades-londres">
+      <div className="ces-london">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/inglaterra#jovenes">← Volver a Inglaterra</Link></header>
 <main>
 <section className="hero"><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">LONDRES · INGLATERRA · CENTRE OF ENGLISH STUDIES</span><h1>Inglés y actividades en Londres para grupos de jóvenes</h1><p>Programa junior de Inglés + Multi-Activity de Centre of English Studies en Londres, dirigido a grupos organizados. Combina clases de inglés, actividades culturales y alojamiento residencial en Kingston.</p><a className="action" href="#programas">Descubre el programa ↓</a></div></section>
@@ -40,6 +41,7 @@ export default function reOfEnglishStudiesInglesActividadesLondresPage() {
 <section className="wrap closing"><div><span className="kicker">MATCHMYCOURSE</span><h2>Organiza tu viaje educativo a Londres</h2><p>Podemos ayudarte a conocer las condiciones del programa Inglés + Multi-Activity de CES en Londres, revisar las alternativas disponibles para grupos organizados y resolver tus dudas antes de reservar.</p></div><a aria-label="Consultar por WhatsApp: Inglés + Multi-Activity de CES Londres" className="jr-contact-btn" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Ingl%C3%A9s%20%2B%20Multi-Activity%20de%20CES%20Londres%20que%20se%20cursa%20en%20Inglaterra.">Solicitar información →</a></section>
 </main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa/inglaterra">Volver a Inglaterra</Link></footer>
       <MicrositeDialogs />
+      </div>
     </div>
   );
 }

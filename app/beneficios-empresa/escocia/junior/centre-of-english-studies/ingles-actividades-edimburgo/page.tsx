@@ -27,7 +27,8 @@ export const viewport: Viewport = {
 
 export default function OfEnglishStudiesInglesActividadesEdimburgoPage() {
   return (
-    <div className="ces-edinburgh">
+    <div className="mmc-escocia-junior-centre-of-english-studies-ingles-actividades-edimburgo">
+      <div className="ces-edinburgh">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/escocia#jovenes">← Volver a Escocia</Link></header>
 <main>
 <section className="hero"><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">EDIMBURGO · ESCOCIA · CENTRE OF ENGLISH STUDIES</span><h1>Inglés y actividades en Edimburgo para jóvenes de 12 a 17 años</h1><p>Conoce el programa Junior Group Programme de Centre of English Studies en Escocia: clases de inglés, excursiones culturales y residencia universitaria para grupos escolares y educativos.</p><a className="action" href="#programas">Descubre el programa ↓</a></div></section>
@@ -40,6 +41,7 @@ export default function OfEnglishStudiesInglesActividadesEdimburgoPage() {
 <section className="wrap closing"><div><span className="kicker">MATCHMYCOURSE</span><h2>Organiza un viaje educativo con MatchMyCourse</h2><p>Consulta las condiciones del programa Inglés + Multi-Activity de CES en Edimburgo para grupos organizados. Podemos ayudarte a revisar fechas, disponibilidad y alternativas de 2 a 4 semanas antes de reservar.</p></div><a aria-label="Consultar por WhatsApp: Inglés + Multi-Activity de CES Edimburgo" className="jr-contact-btn" data-whatsapp-cta="" href="https://wa.me/353831134401?text=Hola%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20el%20programa%20Ingl%C3%A9s%20%2B%20Multi-Activity%20de%20CES%20Edimburgo%20que%20se%20cursa%20en%20Escocia.">Solicitar información →</a></section>
 </main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa/escocia">Volver a Escocia</Link></footer>
       <MicrositeDialogs />
+      </div>
     </div>
   );
 }

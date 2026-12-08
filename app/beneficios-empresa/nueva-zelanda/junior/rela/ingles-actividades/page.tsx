@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 
 export default function NuevaZelandaJuniorRelaInglesActividadesPage() {
   return (
-    <>
+    <div className="mmc-nueva-zelanda-junior-rela-ingles-actividades">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa/nueva-zelanda">← Volver a Nueva Zelanda</Link></header>
 <main>
 <section className="hero">
@@ -145,6 +145,6 @@ export default function NuevaZelandaJuniorRelaInglesActividadesPage() {
 <footer className="rela-footer"><Link href="/beneficios-empresa/nueva-zelanda">← Volver a Nueva Zelanda</Link> · © 2026 MatchMyCourse</footer>
       <ExperiencesCarousel />
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

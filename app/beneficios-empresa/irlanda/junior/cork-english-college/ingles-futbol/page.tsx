@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 
 export default function andaJuniorCorkEnglishCollegeInglesFutbolPage() {
   return (
-    <>
+    <div className="mmc-irlanda-junior-cork-english-college-ingles-futbol">
       <header className="navbar"><Link className="logo" href="/beneficios-empresa"><img alt="MatchMyCourse" src="/beneficios-empresa/assets/logo.png" /></Link><Link className="back" href="/beneficios-empresa">← Volver a programas</Link></header><main>
 <section className="hero"><img alt="Imagen del programa de inglés y fútbol para jóvenes en Cork" className="hero-image" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-futbol/media/hero.webp" /><div className="hero-overlay"></div><div className="hero-copy"><span className="eyebrow">CORK · IRLANDA · CORK ENGLISH COLLEGE</span><h1>Inglés y fútbol en Cork<br /><em>para jóvenes de 11 a 17 años</em></h1><p>Aprende inglés en Cork y disfruta de cinco tardes semanales de fútbol con entrenadores profesionales de la academia de Valencia CF. Una experiencia deportiva y cultural en Irlanda para adolescentes, organizada por Cork English College.</p><a className="action" href="#programas">Descubre los programas ↓</a></div></section>
 <section className="wrap intro" id="programas"><div><span className="kicker">PROGRAMA PARA JÓVENES · VERANO</span><h2>Un verano de fútbol, inglés y convivencia internacional</h2><p>Este programa de verano para jóvenes de 11 a 17 años combina clases de inglés con cinco tardes semanales de entrenamiento y partidos de fútbol con profesionales de Valencia CF. Hay dos opciones de alojamiento: residencia estudiantil o familia anfitriona, con actividades culturales y excursiones en Cork. Las fechas y tarifas publicadas corresponden a 2026.</p></div><div className="logo-school"><div className="club-pair"><img alt="Cork English College" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-futbol/media/cec-logo.png" /><img alt="Valencia CF" src="/beneficios-empresa/irlanda/junior/cork-english-college/ingles-futbol/media/club-logo.png" /></div></div></section>
@@ -57,6 +57,6 @@ export default function andaJuniorCorkEnglishCollegeInglesFutbolPage() {
 <p className="wrap lastnote">Las actividades, excursiones, horarios, precios y disponibilidad están sujetos a confirmación.</p></main><footer>© 2026 MatchMyCourse · <Link href="/beneficios-empresa">Volver al inicio</Link></footer>
       <ProgramModeTabs />
       <MicrositeDialogs />
-    </>
+    </div>
   );
 }

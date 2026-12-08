@@ -1,12 +1,12 @@
 
-.mmc-microsite{
+.mmc-microsite .mmc-landing{
   --mmc-canvas: #fbfcff;
   --mmc-ice: #eaf1ff;
   --mmc-aqua: #dff7f5;
   --mmc-cream: #fff4cc;
 }
 
-.mmc-microsite{
+.mmc-microsite .mmc-landing{
   background-color: var(--mmc-canvas);
   background-image:
     radial-gradient(ellipse 38% 14% at 92% 12%, rgba(223,247,245,.48),transparent 96%),
@@ -17,60 +17,60 @@
   background-repeat:no-repeat;
 }
 
-.mmc-microsite .hero{
+.mmc-microsite .mmc-landing .hero{
   background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(250,252,255,.78) 86%,rgba(246,249,255,.52));
 }
-.mmc-microsite .hero .blob.one{background:radial-gradient(ellipse at 37% 43%,rgba(205,222,255,.52),rgba(234,241,255,.16) 70%,transparent 100%);}
-.mmc-microsite .hero .blob.two{background:radial-gradient(ellipse at 50% 50%,rgba(223,247,245,.43),rgba(237,244,255,.23) 72%,transparent 100%);}
-.mmc-microsite .hero .blob.yellow{background:radial-gradient(ellipse at 42% 47%,rgba(255,244,204,.78),rgba(255,244,204,.06) 80%,transparent 100%);}
-.mmc-microsite .choose.destinations{
+.mmc-microsite .mmc-landing .hero .blob.one{background:radial-gradient(ellipse at 37% 43%,rgba(205,222,255,.52),rgba(234,241,255,.16) 70%,transparent 100%);}
+.mmc-microsite .mmc-landing .hero .blob.two{background:radial-gradient(ellipse at 50% 50%,rgba(223,247,245,.43),rgba(237,244,255,.23) 72%,transparent 100%);}
+.mmc-microsite .mmc-landing .hero .blob.yellow{background:radial-gradient(ellipse at 42% 47%,rgba(255,244,204,.78),rgba(255,244,204,.06) 80%,transparent 100%);}
+.mmc-microsite .mmc-landing .choose.destinations{
   background:
     radial-gradient(ellipse 38% 25% at 96% 28%,rgba(223,247,245,.28),transparent 98%),
     linear-gradient(180deg,rgba(246,249,255,.54),rgba(237,244,255,.73) 47%,rgba(252,253,255,.92));
 }
-.mmc-microsite .choose::before{background:radial-gradient(ellipse,rgba(211,225,255,.40),transparent 77%);}
-.mmc-microsite .choose::after{border-color:rgba(225,234,255,.23);}
-.mmc-microsite .destinations::after{background:radial-gradient(ellipse,rgba(219,233,255,.33),transparent 76%);}
+.mmc-microsite .mmc-landing .choose::before{background:radial-gradient(ellipse,rgba(211,225,255,.40),transparent 77%);}
+.mmc-microsite .mmc-landing .choose::after{border-color:rgba(225,234,255,.23);}
+.mmc-microsite .mmc-landing .destinations::after{background:radial-gradient(ellipse,rgba(219,233,255,.33),transparent 76%);}
 
-.mmc-microsite .partners-marquee-section{
+.mmc-microsite .mmc-landing .partners-marquee-section{
   background:linear-gradient(180deg,rgba(252,253,255,.94),rgba(250,252,255,.95) 63%,rgba(238,245,255,.88));
 }
 
-.mmc-microsite .partners-marquee::before{background:linear-gradient(90deg,#fbfcff,rgba(251,252,255,0));}
-.mmc-microsite .partners-marquee::after{background:linear-gradient(270deg,#fbfcff,rgba(251,252,255,0));}
+.mmc-microsite .mmc-landing .partners-marquee::before{background:linear-gradient(90deg,#fbfcff,rgba(251,252,255,0));}
+.mmc-microsite .mmc-landing .partners-marquee::after{background:linear-gradient(270deg,#fbfcff,rgba(251,252,255,0));}
 
-.mmc-microsite .why-mmc-section{background:linear-gradient(180deg,rgba(238,245,255,.88),rgba(239,245,255,.88) 54%,rgba(249,251,255,.89));}
-.mmc-microsite .why-mmc-section::before{
+.mmc-microsite .mmc-landing .why-mmc-section{background:linear-gradient(180deg,rgba(238,245,255,.88),rgba(239,245,255,.88) 54%,rgba(249,251,255,.89));}
+.mmc-microsite .mmc-landing .why-mmc-section::before{
   inset:0 -3%;border-radius:0;
   background:
     radial-gradient(ellipse 42% 55% at 0% 40%,rgba(197,218,255,.29),transparent 95%),
     radial-gradient(ellipse 35% 55% at 100% 66%,rgba(223,247,245,.49),transparent 95%);
 }
-.mmc-microsite .why-mmc-section::after{
+.mmc-microsite .mmc-landing .why-mmc-section::after{
   inset:auto -3% -1px;height:100px;
   background:linear-gradient(0deg,rgba(249,251,255,.95),transparent);
 }
 
-.mmc-microsite .about-mmc-section{
+.mmc-microsite .mmc-landing .about-mmc-section{
   background:
     radial-gradient(ellipse 35% 50% at 100% 54%,rgba(223,247,245,.32),transparent 98%),
     linear-gradient(180deg,rgba(249,251,255,.94),rgba(255,255,255,.93) 47%,rgba(246,249,255,.93));
 }
-.mmc-microsite .about-mmc-section::before{
+.mmc-microsite .mmc-landing .about-mmc-section::before{
   background:radial-gradient(ellipse at center,rgba(214,227,255,.20),rgba(234,241,255,.09) 62%,transparent 85%);
 }
 
-.mmc-microsite .how-mmc-section{
+.mmc-microsite .mmc-landing .how-mmc-section{
   background:
     radial-gradient(ellipse 41% 51% at 0% 60%,rgba(255,244,204,.23),transparent 96%),
     radial-gradient(ellipse 42% 52% at 100% 45%,rgba(223,247,245,.28),transparent 96%),
     linear-gradient(180deg,rgba(246,249,255,.94),rgba(242,247,255,.98));
 }
 
-.mmc-microsite .institutional-mmc{
+.mmc-microsite .mmc-landing .institutional-mmc{
   background:transparent;
 }
-.mmc-microsite .institutional-mmc::before{
+.mmc-microsite .mmc-landing .institutional-mmc::before{
   content:"";position:absolute;inset:0;z-index:-1;
   width:auto;height:auto;top:0;left:0;right:0;bottom:0;
   border-radius:0;transform:none;
@@ -81,23 +81,23 @@
   -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 11%,#000 87%,transparent 100%);
   mask-image:linear-gradient(to bottom,transparent 0%,#000 11%,#000 87%,transparent 100%);
 }
-.mmc-microsite .institutional-mmc::after{
+.mmc-microsite .mmc-landing .institutional-mmc::after{
   width:min(75vw,900px);height:390px;top:9%;right:-24%;bottom:auto;left:auto;
   background:radial-gradient(ellipse at center,rgba(175,202,255,.10),transparent 73%);
   border-radius:50%;transform:none;
 }
 
-.mmc-microsite .site-footer{
+.mmc-microsite .mmc-landing .site-footer{
   border-top-color:transparent;
   background:linear-gradient(180deg,rgba(239,245,255,.96),#f5f8ff 42%,#f1f6ff 100%);
 }
 @media(max-width:700px) {
   
-  .mmc-microsite{background-image:linear-gradient(180deg,#fff,#f8faff 35%,#f5f8ff 75%,#f3f7ff);}
-  .mmc-microsite .hero .blob.one, .mmc-microsite .hero .blob.two{opacity:.56;}
-  .mmc-microsite .hero .blob.yellow{opacity:.48;}
-  .mmc-microsite .about-mmc-section::before{opacity:.62;}
-  .mmc-microsite .institutional-mmc::before{
+  .mmc-microsite .mmc-landing{background-image:linear-gradient(180deg,#fff,#f8faff 35%,#f5f8ff 75%,#f3f7ff);}
+  .mmc-microsite .mmc-landing .hero .blob.one, .mmc-microsite .mmc-landing .hero .blob.two{opacity:.56;}
+  .mmc-microsite .mmc-landing .hero .blob.yellow{opacity:.48;}
+  .mmc-microsite .mmc-landing .about-mmc-section::before{opacity:.62;}
+  .mmc-microsite .mmc-landing .institutional-mmc::before{
     -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 93%,transparent 100%);
     mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 93%,transparent 100%);
   }
